@@ -35,20 +35,22 @@ When I searched for Autism Symptoms Dimensions Questionnaire online quiz, I coul
 
 ## Project Structure
 
-project
-|
-|__app.py
-|__requirements.txt
-|__static/      #generated charts
-|__templates/   #HTML files
+project/
+│
+├── app.py
+├── requirements.txt
+├── static/ # generated charts
+└── templates/ # HTML files
 
 ## To Run locally
 
+``` bash
 git clone https://github.com/spidersenses/asdq_site.git
 cd asdq_site
 
 pip install -r requirements.txt
 python app.py
+```
 
 Then open:
 
