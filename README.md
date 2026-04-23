@@ -34,14 +34,14 @@ When I searched for Autism Symptoms Dimensions Questionnaire online quiz, I coul
 - Deployment: Render
 
 ## Project Structure
-
+```text
 project/
 │
 ├── app.py
 ├── requirements.txt
 ├── static/ # generated charts
 └── templates/ # HTML files
-
+```
 ## To Run locally
 
 ``` bash
